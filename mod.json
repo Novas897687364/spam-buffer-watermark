@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "novas.spam-buffer-watermark",
+	"name": "Spam Buffer Watermark Toggle",
+	"version": "v1.0.0",
+	"developer": "Novas",
+	"description": "Adds a button to Spam Buffer that turns its watermark off and on",
+	"settings": {
+		"show-watermark": {
+			"name": "Show Watermark",
+			"description": "Shows the <cy>Spam Buffer by C5least</c> text at the bottom of the screen. Same switch as the <cg>WATERMARK</c> button in the Spam Buffer menu.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
